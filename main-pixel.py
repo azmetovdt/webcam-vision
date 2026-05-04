@@ -21,6 +21,8 @@ hand_history = [] # Список для хранения координат
 
 cap = cv2.VideoCapture(1) # Твой индекс камеры
 
+cv2.namedWindow("Tracking", cv2.WINDOW_NORMAL)
+
 def draw_glitch(image, landmark_list, history):
     # Добавляем текущие координаты в историю
     current_frame_landmarks = []
